@@ -1,0 +1,4 @@
+fonttools>=4.50
+uharfbuzz>=0.37
+Brotli>=1.1
+matplotlib>=3.7
